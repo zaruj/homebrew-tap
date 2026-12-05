@@ -3,8 +3,12 @@
 Homebrew casks for apps by zaruj.
 
 ```bash
-brew install --cask zaruj/tap/winter
+brew tap zaruj/tap
+brew trust zaruj/tap        # Homebrew 7+ asks before loading third-party taps
+brew install --cask winter
 ```
+
+Works on Apple Silicon and Intel Macs.
 
 Update with `brew upgrade --cask zaruj/tap/winter`.
 
